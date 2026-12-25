@@ -1,0 +1,19 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 3935438607b1a14479c087a207fbe71e, type: 3}
+  m_Name: TokenConfig 1
+  m_EditorClassIdentifier: Assembly-CSharp::ConveyorSort.ItemConfig
+  _type: 1
+  _icon: {fileID: 685539075, guid: 9de12e2b8a5e5814592cea16900c29f3, type: 3}
+  _itemPrefab: {fileID: 232602772102418683, guid: 65283dc2db5a9834f954d8e416a2566e, type: 3}
+  _holderPrefab: {fileID: 4627379280547809358, guid: 30b5f440ecc864549bb47c81a7bdef60, type: 3}
+  _itemSize: {x: 150, y: 150, z: 10}

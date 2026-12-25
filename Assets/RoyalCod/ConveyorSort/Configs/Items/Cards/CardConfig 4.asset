@@ -1,0 +1,18 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 3935438607b1a14479c087a207fbe71e, type: 3}
+  m_Name: CardConfig 4
+  m_EditorClassIdentifier: Assembly-CSharp::ConveyorSort.ItemConfig
+  _type: 4
+  _itemPrefab: {fileID: 4734706132847657001, guid: 7684b9d72d291c747801443db926de6e, type: 3}
+  _holderPrefab: {fileID: -629036266189515157, guid: a969f6294fe4de74599fc8add82fcd3d, type: 3}
+  _itemSize: {x: 150, y: 150, z: 10}

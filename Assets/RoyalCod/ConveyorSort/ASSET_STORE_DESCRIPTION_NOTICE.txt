@@ -1,0 +1,10 @@
+Asset Store description - text to add before resubmission
+=========================================================
+
+REQUIRED DEPENDENCY
+This asset requires Unity Splines (com.unity.splines), available through Unity Package Manager. Unity Splines is not included in this package.
+
+THIRD-PARTY / LICENSING NOTICE
+This asset uses Unity Splines by Unity Technologies under the license supplied with that Unity package; see Third-Party Notices.txt in the package for details. Unity Splines is a required external dependency and is not redistributed with this asset.
+
+Before resubmission, verify that every bundled font, audio clip, image, texture, model, shader, and other media file was created by you or is covered by a Unity Asset Store-compatible license. If any bundled file is third-party content, list it in Third-Party Notices.txt and include its license text in the package.

@@ -1,0 +1,10 @@
+ConveyorSort - Requirements and Dependencies
+============================================
+
+Required Unity package:
+- Unity Splines (com.unity.splines)
+
+Install the package using Unity Package Manager before using ConveyorSort.
+ConveyorSort references UnityEngine.Splines in its runtime scripts; Unity Splines itself is not redistributed inside this Asset Store package.
+
+Text rendering in the demo content uses TextMesh Pro, supplied by Unity.

@@ -1,0 +1,200 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e1edb281f4111884ead6de3774c6fba0, type: 3}
+  m_Name: TokenLevelConfig_10
+  m_EditorClassIdentifier: Assembly-CSharp::ConveyorSort.LevelConfig
+  _fieldSize: {x: 20, y: 30}
+  _itemSetConfig: {fileID: 11400000, guid: 50d1b0f6375f40fe95c76279b9cea4d9, type: 2}
+  _conveyorConfig: {fileID: 11400000, guid: eb05dd8cf21c2534e98f7dcabada16e6, type: 2}
+  _conveyorMapPoints:
+  - {x: -5.3999996, y: 9.9}
+  - {x: -4.8548074, y: 7.8403835}
+  - {x: -2.6999998, y: 8.099999}
+  - {x: -1.8, y: 10.799999}
+  - {x: 2.3624992, y: 10.696154}
+  - {x: 0.9, y: 4.5}
+  - {x: -1.8, y: 4.0499997}
+  - {x: -3.868269, y: 5.3999996}
+  - {x: -5.3999996, y: 4.95}
+  - {x: -5.3999996, y: 3.1499999}
+  - {x: 0, y: 0.9}
+  - {x: 3.452885, y: -0.46730787}
+  - {x: 3.2451918, y: -3.9461534}
+  - {x: -3.297115, y: -3.9461534}
+  - {x: -3.6, y: 0}
+  - {x: -5.3999996, y: 0}
+  - {x: -5.3999996, y: -5.3999996}
+  - {x: 4.699038, y: -5.451923}
+  - {x: 5.9971147, y: 0.7788459}
+  - {x: 3.6, y: 5.3999996}
+  - {x: 5.3999996, y: 9.9}
+  _coordinateSystemVersion: 1
+  _deckMapPlacements:
+  - mapPosition: {x: -5.3999996, y: -12.599999}
+    rotationY: 0
+    deckData:
+      _deckSets:
+      - _itemType: 3
+        _amount: 4
+      - _itemType: 2
+        _amount: 4
+      - _itemType: 1
+        _amount: 3
+      - _itemType: 4
+        _amount: 3
+      - _itemType: 3
+        _amount: 4
+      - _itemType: 4
+        _amount: 4
+      - _itemType: 1
+        _amount: 3
+      - _itemType: 3
+        _amount: 3
+      - _itemType: 2
+        _amount: 3
+      - _itemType: 3
+        _amount: 4
+      - _itemType: 1
+        _amount: 3
+      - _itemType: 2
+        _amount: 4
+      - _itemType: 3
+        _amount: 4
+      - _itemType: 1
+        _amount: 3
+      - _itemType: 3
+        _amount: 4
+  - mapPosition: {x: -1.8, y: -12.599999}
+    rotationY: 0
+    deckData:
+      _deckSets:
+      - _itemType: 2
+        _amount: 4
+      - _itemType: 1
+        _amount: 4
+      - _itemType: 4
+        _amount: 8
+      - _itemType: 3
+        _amount: 3
+      - _itemType: 2
+        _amount: 3
+      - _itemType: 1
+        _amount: 3
+      - _itemType: 4
+        _amount: 3
+      - _itemType: 1
+        _amount: 8
+      - _itemType: 4
+        _amount: 3
+      - _itemType: 1
+        _amount: 4
+      - _itemType: 2
+        _amount: 4
+      - _itemType: 4
+        _amount: 4
+  - mapPosition: {x: 1.8, y: -12.599999}
+    rotationY: 0
+    deckData:
+      _deckSets:
+      - _itemType: 1
+        _amount: 4
+      - _itemType: 3
+        _amount: 3
+      - _itemType: 4
+        _amount: 6
+      - _itemType: 3
+        _amount: 3
+      - _itemType: 1
+        _amount: 4
+      - _itemType: 3
+        _amount: 3
+      - _itemType: 1
+        _amount: 3
+      - _itemType: 3
+        _amount: 3
+      - _itemType: 1
+        _amount: 3
+      - _itemType: 3
+        _amount: 4
+      - _itemType: 2
+        _amount: 4
+      - _itemType: 3
+        _amount: 3
+      - _itemType: 2
+        _amount: 3
+      - _itemType: 4
+        _amount: 4
+  - mapPosition: {x: 5.3999996, y: -12.599999}
+    rotationY: 0
+    deckData:
+      _deckSets:
+      - _itemType: 2
+        _amount: 3
+      - _itemType: 3
+        _amount: 3
+      - _itemType: 4
+        _amount: 4
+      - _itemType: 2
+        _amount: 3
+      - _itemType: 4
+        _amount: 3
+      - _itemType: 1
+        _amount: 4
+      - _itemType: 3
+        _amount: 4
+      - _itemType: 2
+        _amount: 3
+      - _itemType: 1
+        _amount: 4
+      - _itemType: 2
+        _amount: 3
+      - _itemType: 1
+        _amount: 3
+      - _itemType: 4
+        _amount: 4
+      - _itemType: 2
+        _amount: 4
+      - _itemType: 3
+        _amount: 4
+      - _itemType: 2
+        _amount: 4
+      - _itemType: 4
+        _amount: 3
+  _pickUperMapPlacements:
+  - mapPosition: {x: 0, y: 9}
+    rotationY: -115
+    itemQueue: 0100000003000000020000000400000001000000
+  - mapPosition: {x: -0.90865356, y: 6.3865385}
+    rotationY: -64.6
+    itemQueue: 0400000001000000030000000200000004000000
+  - mapPosition: {x: 6.1528845, y: 5.6076927}
+    rotationY: 80
+    itemQueue: 020000000400000001000000030000000200000001000000
+  - mapPosition: {x: 1.3499999, y: -1.8}
+    rotationY: -90
+    itemQueue: 0300000002000000040000000100000003000000
+  - mapPosition: {x: -1.3499999, y: -1.3499999}
+    rotationY: 15
+    itemQueue: 0100000002000000030000000400000001000000
+  - mapPosition: {x: 2.2067306, y: 2.7000005}
+    rotationY: 45
+    itemQueue: 02000000030000000400000003000000
+  _itemSumpMapPlacement:
+    mapPosition: {x: 0, y: -9}
+    rotationY: 0
+  _countingMachineMapPlacement:
+    mapPosition: {x: -5.3999996, y: 9.9}
+    rotationY: -5
+  _receiverMapPlacement:
+    mapPosition: {x: 5.3999996, y: 9.9}
+    rotationY: 30
+  _objects: []

@@ -1,0 +1,30 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 51b1bd2166778df459b5cc6cc43f44a3, type: 3}
+  m_Name: GameData_Tokens
+  m_EditorClassIdentifier: Assembly-CSharp::ConveyorSort.GameData
+  _levelConfigs:
+  - {fileID: 11400000, guid: 74ba726bd0937cf49b2ad5d51934e232, type: 2}
+  - {fileID: 11400000, guid: b3af250c1ea9a754aad5f2c37bc18817, type: 2}
+  - {fileID: 11400000, guid: e42481b688fd9db4d8a51ae0f66d0b12, type: 2}
+  - {fileID: 11400000, guid: 2a5815877ab9db14aba1ce2c9160f3f6, type: 2}
+  - {fileID: 11400000, guid: 6e6ba2bdeed71ef48becf5a11bbb02e6, type: 2}
+  - {fileID: 11400000, guid: 4cdbdcd7c6b4d444c901af7db4c57c63, type: 2}
+  - {fileID: 11400000, guid: 57ca210fc22089445925118cac5efb38, type: 2}
+  - {fileID: 11400000, guid: 78c9b542f2881b34bbc7c14a0b2414fc, type: 2}
+  - {fileID: 11400000, guid: e5b2c4abdf9b4e244bd597d54793fb49, type: 2}
+  - {fileID: 11400000, guid: b9e2ad93adc71a842b39ec78d5abc8cd, type: 2}
+  _fxConfig: {fileID: 11400000, guid: 9ff7dc69c061423428449021717613ea, type: 2}
+  _cameraPadding: 0.02
+  _cameraZoom: 1.25
+  _minimumTouchSize: 96
+  _touchAreaPadding: {x: 12, y: 12}

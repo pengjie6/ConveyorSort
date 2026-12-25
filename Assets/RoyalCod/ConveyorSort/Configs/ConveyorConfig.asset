@@ -1,0 +1,27 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: df7110729b6129340a3ed3be1fbc386f, type: 3}
+  m_Name: ConveyorConfig
+  m_EditorClassIdentifier: Assembly-CSharp::ConveyorSort.ConveyorConfig
+  _segmentsPerCurve: 32
+  _width: 1.9
+  _height: 1
+  _beltWidth: 1.4
+  _beltYOffset: 0.1
+  _pickUpTriggerOffset: 3
+  _pickUpTriggerRadius: 1
+  _toCounterFlyDuration: 0.5
+  _nextItemMovementDelay: 0.1
+  _toReceiverMovementSpeed: 8
+  _itemJumpPower: 5
+  _beltMaterial: {fileID: 2100000, guid: 21b7741e0305e33448783363be89b264, type: 2}
+  _bodyMaterial: {fileID: 2100000, guid: de7d9d7bb9aa71f4499ead4f4a135ad5, type: 2}

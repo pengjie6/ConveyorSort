@@ -1,0 +1,21 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 0d207ed5f2d54ba40955334bc5e6ee3c, type: 3}
+  m_Name: FxConfig
+  m_EditorClassIdentifier: Assembly-CSharp::ConveyorSort.FxConfig
+  _pickUpVfx: {fileID: -7364106467589102007, guid: 9da4dc7edb8d0d744936ae18f9080753, type: 3}
+  _itemInsertVfx: {fileID: -7364106467589102007, guid: 46f75028dd77a9247a19cd8ad5aef409, type: 3}
+  _pickUpSfx: {fileID: 2927315424163199449, guid: 206dddc62ffe3e8499444868c0b85188, type: 3}
+  _holderReloadSfx: {fileID: -3240347454308532177, guid: 6aa6b1d4eb1704f4da81cc4655854d3f, type: 3}
+  _itemFlySfx: {fileID: -6057025550393364495, guid: 67335601682a4fe41b264fb23416cbcf, type: 3}
+  _insertItemSfx: {fileID: -6057025550393364495, guid: e9c04e7018e544e40b8c3f9b704c6d56, type: 3}
+  _failSfx: {fileID: -6612562431820477237, guid: 827e978a2713eba46982d542f0b1cdbf, type: 3}

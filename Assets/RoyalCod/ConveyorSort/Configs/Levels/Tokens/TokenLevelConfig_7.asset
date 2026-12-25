@@ -1,0 +1,154 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e1edb281f4111884ead6de3774c6fba0, type: 3}
+  m_Name: TokenLevelConfig_7
+  m_EditorClassIdentifier: Assembly-CSharp::ConveyorSort.LevelConfig
+  _fieldSize: {x: 20, y: 30}
+  _itemSetConfig: {fileID: 11400000, guid: 50d1b0f6375f40fe95c76279b9cea4d9, type: 2}
+  _conveyorConfig: {fileID: 11400000, guid: eb05dd8cf21c2534e98f7dcabada16e6, type: 2}
+  _conveyorMapPoints:
+  - {x: 4.7691336, y: 10.280768}
+  - {x: 5.740096, y: -1.9038466}
+  - {x: 3.3412497, y: -2.5384612}
+  - {x: 3.1699042, y: 4.696154}
+  - {x: 0.9424039, y: 4.8865395}
+  - {x: 0.48548028, y: -3.0461538}
+  - {x: -3.8552885, y: -3.2999997}
+  - {x: -5.2260575, y: 0.7615394}
+  - {x: -4.7120185, y: 5.965384}
+  - {x: -2.1989424, y: 9.900001}
+  - {x: 1.6849033, y: 10.344232}
+  _coordinateSystemVersion: 1
+  _deckMapPlacements:
+  - mapPosition: {x: -5.3974037, y: -13.58077}
+    rotationY: -15
+    deckData:
+      _deckSets:
+      - _itemType: 2
+        _amount: 4
+      - _itemType: 1
+        _amount: 4
+      - _itemType: 3
+        _amount: 3
+      - _itemType: 2
+        _amount: 3
+      - _itemType: 3
+        _amount: 4
+      - _itemType: 1
+        _amount: 3
+      - _itemType: 4
+        _amount: 3
+      - _itemType: 1
+        _amount: 3
+      - _itemType: 3
+        _amount: 4
+      - _itemType: 2
+        _amount: 4
+      - _itemType: 3
+        _amount: 3
+  - mapPosition: {x: -1.98, y: -11.803846}
+    rotationY: -5
+    deckData:
+      _deckSets:
+      - _itemType: 2
+        _amount: 3
+      - _itemType: 3
+        _amount: 4
+      - _itemType: 4
+        _amount: 3
+      - _itemType: 3
+        _amount: 4
+      - _itemType: 4
+        _amount: 3
+      - _itemType: 2
+        _amount: 4
+      - _itemType: 3
+        _amount: 4
+      - _itemType: 4
+        _amount: 4
+      - _itemType: 1
+        _amount: 4
+      - _itemType: 4
+        _amount: 3
+  - mapPosition: {x: 1.5706732, y: -13.517308}
+    rotationY: 7
+    deckData:
+      _deckSets:
+      - _itemType: 2
+        _amount: 3
+      - _itemType: 1
+        _amount: 3
+      - _itemType: 4
+        _amount: 4
+      - _itemType: 1
+        _amount: 4
+      - _itemType: 3
+        _amount: 3
+      - _itemType: 1
+        _amount: 4
+      - _itemType: 3
+        _amount: 3
+      - _itemType: 2
+        _amount: 4
+      - _itemType: 1
+        _amount: 3
+      - _itemType: 3
+        _amount: 3
+      - _itemType: 4
+        _amount: 3
+  - mapPosition: {x: 5.4449997, y: -12.248076}
+    rotationY: 15
+    deckData:
+      _deckSets:
+      - _itemType: 4
+        _amount: 4
+      - _itemType: 2
+        _amount: 4
+      - _itemType: 4
+        _amount: 4
+      - _itemType: 1
+        _amount: 3
+      - _itemType: 3
+        _amount: 3
+      - _itemType: 2
+        _amount: 3
+      - _itemType: 1
+        _amount: 4
+      - _itemType: 3
+        _amount: 4
+      - _itemType: 4
+        _amount: 4
+      - _itemType: 2
+        _amount: 3
+  _pickUperMapPlacements:
+  - mapPosition: {x: -5.8543267, y: 10.471155}
+    rotationY: -50
+    itemQueue: 010000000300000002000000040000000100000003000000
+  - mapPosition: {x: -1.85625, y: -0.55}
+    rotationY: 0
+    itemQueue: 0400000001000000030000000200000004000000
+  - mapPosition: {x: -2.1418269, y: 3.1730773}
+    rotationY: -90
+    itemQueue: 0300000002000000010000000400000003000000
+  - mapPosition: {x: -1.1708652, y: 6.726923}
+    rotationY: 119.6
+    itemQueue: 0200000004000000030000000100000002000000
+  _itemSumpMapPlacement:
+    mapPosition: {x: 0, y: -7}
+    rotationY: 0
+  _countingMachineMapPlacement:
+    mapPosition: {x: 4.7691336, y: 10.280768}
+    rotationY: -5
+  _receiverMapPlacement:
+    mapPosition: {x: 1.6277888, y: 10.344232}
+    rotationY: 90
+  _objects: []

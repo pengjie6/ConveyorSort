@@ -1,0 +1,32 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: efa3d182d2db4487adbd3421542969a5, type: 3}
+  m_Name: ItemSetConfig_Cards
+  m_EditorClassIdentifier: Assembly-CSharp::ConveyorSort.ItemSetConfig
+  _itemConfigs:
+  - {fileID: 11400000, guid: 551a675695ac5674297a9f58a3bf3257, type: 2}
+  - {fileID: 11400000, guid: 9bb4aeab3b4119148aabf0cf763f9f03, type: 2}
+  - {fileID: 11400000, guid: cc15d8e0167691248b150fbf5b4dab90, type: 2}
+  - {fileID: 11400000, guid: dc66f8b03e3299d489c2fb86a6c30627, type: 2}
+  _deckItemOffsetY: 0.35
+  _itemOffsetOnConveyor: {x: 0, y: 1.85, z: 0}
+  _itemRotOnConveyor: {x: 0, y: 0, z: 0}
+  _itemRotInSump: {x: 0, y: 0, z: 0}
+  _itemRotInPickUper: {x: 0, y: 0, z: 0}
+  _itemRotInDeck: {x: 90, y: 0, z: 0}
+  _itemStartJumpOffset: {x: 0, y: 2.5, z: -2}
+  _itemStartJumpRotation: {x: 35, y: 15, z: 0}
+  _pickUperPrefab: {fileID: 6874239464788843234, guid: 7a8fe3f2036449649a04cf59ccd4a1c6, type: 3}
+  _itemSumpPrefab: {fileID: 4446595204037328500, guid: 4c04bea1a12777641879cf5649417f92, type: 3}
+  _countingMachinePrefab: {fileID: 5991444394950450209, guid: 7f24361784898b24ba0f600825fb9bed, type: 3}
+  _deckBodyPrefab: {fileID: 3991828257731298832, guid: 6758fec04e664aa4091ce93080713f7b, type: 3}
+  _receiverPrefab: {fileID: 1294299681731053435, guid: d1d8737f1363c1d44973d797bdb211a5, type: 3}

@@ -1,0 +1,22 @@
+ConveyorSort - Third-Party Notices
+==================================
+
+This package does not redistribute the Unity Splines package or its source code.
+ConveyorSort requires Unity Splines (package ID: com.unity.splines) as an external Unity Package Manager dependency.
+
+Unity Splines
+-------------
+Provider: Unity Technologies
+Package ID: com.unity.splines
+Purpose in ConveyorSort: spline-based conveyor paths and item movement.
+Distribution: NOT included in this Asset Store package. Install it separately through Unity Package Manager.
+License: Unity Package Distribution License (as supplied with the Unity Splines package by Unity Technologies).
+License information: https://unity.com/legal/licenses/unity-package-distribution-license
+
+Unity-provided dependencies such as TextMesh Pro are referenced through Unity APIs/assets and are not redistributed as third-party source packages by ConveyorSort.
+
+No other third-party code, fonts, SDKs, plug-ins, or packages are intentionally redistributed with ConveyorSort.
+
+IMPORTANT FOR THE PUBLISHER
+---------------------------
+If any image, texture, model, shader, sound/audio file, or other media file in this package was obtained from a third party rather than created by the publisher, add that component and its compatible license to this notice before submission and include the corresponding license text in the package. Unity Asset Store Submission Guidelines require licenses for third-party content.

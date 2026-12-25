@@ -1,0 +1,22 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 51b1bd2166778df459b5cc6cc43f44a3, type: 3}
+  m_Name: GameData_Cards
+  m_EditorClassIdentifier: Assembly-CSharp::ConveyorSort.GameData
+  _levelConfigs:
+  - {fileID: 11400000, guid: 62dd3151b5ac9474fb2380ea240a75ec, type: 2}
+  - {fileID: 11400000, guid: 26ed3d9cc814ab54e95211a27338a99b, type: 2}
+  _fxConfig: {fileID: 11400000, guid: 9ff7dc69c061423428449021717613ea, type: 2}
+  _cameraPadding: 0.02
+  _cameraZoom: 1.25
+  _minimumTouchSize: 96
+  _touchAreaPadding: {x: 12, y: 12}
